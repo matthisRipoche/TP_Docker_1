@@ -1,0 +1,8 @@
+NEW Docker vous donne l'isolement sans la douleur des VM.
+NEW Build once, run anywhere (du moins en théorie).
+NEW Les couches de Docker sont des caches déguisés.
+NEW Ma citation est la.
+NEW Ma citation est la.2
+NEW Ma citation est la.3
+NEW Ma citation est la.4
+NEW Ma citation est la.5
